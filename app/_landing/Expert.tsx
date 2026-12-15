@@ -24,6 +24,7 @@ const MEDIA: Pic[] = [
   { src: '/media/media-01.webp', w: 722, h: 600, alt: 'Sakal feature: Fitness Guru Dinesh Vernekar' },
   { src: '/media/media-02.webp', w: 483, h: 600, alt: 'The Indian Express: Older people need more presence at the gym than the young' },
   { src: '/media/media-03.webp', w: 562, h: 600, alt: 'Marathi newspaper feature: Fitness Funda with Dinesh Vernekar' },
+  { src: '/media/media-04.webp', w: 960, h: 720, alt: 'Dinesh Vernekar receiving a Sakal Idols of Belgaum 2022 Certificate of Recognition for Healthcare & Wellness' },
 ];
 
 const CREDS = [

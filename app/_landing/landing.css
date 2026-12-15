@@ -600,8 +600,8 @@
 .sdp-proof { padding: 80px 0; position: relative; overflow: hidden; }
 
 .sdp-root .sdp-vt-list {
-  display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px;
-  width: 100%; max-width: 640px; margin: 0 auto;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px;
+  width: 100%; max-width: 900px; margin: 0 auto;
 }
 .sdp-vt {
   border-radius: var(--r-lg); overflow: hidden;
@@ -741,8 +741,8 @@
 }
 
 .sdp-root .sdp-media-grid {
-  display: grid; grid-template-columns: repeat(3, 1fr);
-  gap: 14px; max-width: 800px; margin: 52px auto 0;
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 14px; max-width: 1040px; margin: 52px auto 0;
 }
 .sdp-media-tile {
   min-width: 0; aspect-ratio: 4 / 3;
@@ -1001,6 +1001,7 @@
 }
 
 @media (max-width: 768px) {
+  .sdp-root .sdp-vt-list { grid-template-columns: repeat(2, 1fr); max-width: 640px; }
   .sdp-who, .sdp-proof, .sdp-wa,
   .sdp-coach, .sdp-prog, .sdp-guar, .sdp-faq { padding: 56px 0; }
   .sdp-finale { padding: 72px 0 36px; }

@@ -27,12 +27,12 @@ const vt = (name: string, vimeoId: string): Testimonial => ({
 });
 
 const VIDEOS: Testimonial[] = [
-  vt('Anil', '1251593679'),
+  vt('Bhavesh', '1251593681'),
+  vt('Nadeem', '1251593678'),
   vt('Sushma', '1251593800'),
   vt('Seema', '1251593732'),
-  vt('Nadeem', '1251593678'),
+  vt('Anil', '1251593679'),
   vt('Deepak', '1251593677'),
-  vt('Bhavesh', '1251593681'),
 ];
 const VIDEO_RATIO = '9 / 16';
 

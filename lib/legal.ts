@@ -21,7 +21,7 @@ export const LEGAL = {
   /** Digits with the country code, e.g. '+9198XXXXXXXX'. Empty disables tel: and wa.me links. */
   phoneHref: '+919986992966',
   /** Refund and data requests land here. Empty disables mailto: links. */
-  email: 'dvernnekar@gmail.com',
+  email: 'diabetesmukktbharat@gmail.com',
   /** The state or district court seat. Read as "the courts in …". */
   jurisdiction: 'Karnataka',
   /** The date the policies are published under. */

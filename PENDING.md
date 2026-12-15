@@ -15,7 +15,7 @@ Nothing below is invented. Every open item is UNKNOWN until Atul or the client s
 
 ## 1 · Client facts (`lib/legal.ts`), DONE 2026-12-07
 
-- Filled from Atul: entity and trading name "i Like Fitness", Belagavi address, +91 99869 92966, dvernnekar@gmail.com, jurisdiction Karnataka. `legalName` = Dinesh Vernekar, `effectiveDate` = 1 December 2026 (change to go-live date if different).
+- Filled from Atul: entity and trading name "i Like Fitness", Belagavi address, +91 99869 92966, diabetesmukktbharat@gmail.com, jurisdiction Karnataka. `legalName` = Dinesh Vernekar, `effectiveDate` = 1 December 2026 (change to go-live date if different).
 - Trading name equals the entity, so `TRADING_AS` is empty and no "trading as" line renders.
 - Footer disclaimer is the house standard (client supplied none), with a diabetes medication line.
 
