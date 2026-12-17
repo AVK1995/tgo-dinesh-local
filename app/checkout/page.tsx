@@ -23,6 +23,7 @@ import { collectSignals } from '@/lib/client-signals';
 import { trackAddToCart, trackBeginCheckout, trackInitiateCheckout } from '@/lib/track';
 import { asset } from '@/app/_landing/asset-version';
 import { SiteFooter } from '@/components/shared/SiteFooter';
+import { CHRISTMAS_BAR, ChristmasBar } from './ChristmasBar';
 import { PaymentLogos } from '@/components/shared/PaymentLogos';
 import {
   ArrowRightIcon,
@@ -232,7 +233,8 @@ export default function CheckoutPage() {
   };
 
   return (
-    <div className="sm-pay">
+    <div className={CHRISTMAS_BAR ? 'sm-pay sm-xmas' : 'sm-pay'}>
+      {CHRISTMAS_BAR && <ChristmasBar />}
       <nav className="pay-steps" aria-label="Booking progress">
         <span className="pay-step is-on">
           <span className="pay-step-n">1</span>
